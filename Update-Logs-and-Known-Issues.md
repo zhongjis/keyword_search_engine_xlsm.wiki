@@ -1,7 +1,10 @@
 ## Known Issues
-1. temporary file such as ~$worddata.xlsm will also be considered as valid input file.
+1. temporary file such as ~$worddata.xlsm will also be considered as a valid input file.
 
-## Update:
+## Update History
+### November 21st, 2019
+- house cleaning. prepare for future development
+
 ### August 17th, 2019
 - House cleaning
 
@@ -17,7 +20,7 @@
 - Known Issue: HashMap dict_skill_fullNames is not correctly generated. the fullNames list is never updated when key exists. (Solved)
 
 ### August 7th, 2019
-- every parts are ready except tfidf calculation 
+- every part are ready except tfidf calculation 
 - cuz this is the first version, all parts are hardcoded. 
 - the database is not used, ignore database error for now.
 - Thank you for your patience:)
