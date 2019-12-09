@@ -2,6 +2,11 @@
 1. temporary file such as ~$worddata.xlsm will also be considered as a valid input file.
 
 ## Update History
+### December 4th, 2019
+- now the app will be able to use Mongodb for result recording
+- add an interactive user interface in the console
+- cleaned the code again.
+
 ### November 21st, 2019
 - house cleaning. prepare for future development
 
